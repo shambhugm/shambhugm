@@ -15,7 +15,6 @@
 - 🐧 Experienced with Linux environments (Ubuntu, CentOS, RHEL)
 - ☁️ Working with AWS services like EC2, S3, EBS, IAM, Lambda, and Route 53
 - 🔧 Interested in Cloud Infrastructure, Server Management, and Troubleshooting
-- 🎯 Preparing for **AWS Solutions Architect – Associate (SAA-C03)**
 - 📍 Based in India
 
 ---
